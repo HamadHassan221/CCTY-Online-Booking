@@ -1,0 +1,342 @@
+export const packages = {
+  regular: {
+    id: 'regular',
+    label: 'Regular Packages',
+    icon: '🎮',
+    color: '#4fc3f7',
+    description: 'The perfect entry into the Cosmo City universe',
+    items: [
+      {
+        id: 'entry',
+        name: 'Entry Experience',
+        price: 600,
+        tag: null,
+        tagColor: null,
+        tagBg: null,
+        tagBorder: null,
+        description: 'Perfect introduction to the Cosmo City universe.',
+        perks: [
+          '2 Hours of Arcade Play',
+          'Standard Game Access',
+          'Welcome Drink',
+          'Digital Photo',
+        ],
+        upsellTo: 'bonus',
+        upsellMsg:
+          'Upgrade to 950 EGP and unlock +320 EGP in bonus value — extra playtime, priority boarding, and a significantly better overall experience. Small step up, massive difference.',
+      },
+      {
+        id: 'bonus',
+        name: 'Bonus Ticket',
+        price: 950,
+        tag: 'Most Popular',
+        tagColor: '#f7c948',
+        tagBg: 'rgba(247,201,72,0.12)',
+        tagBorder: 'rgba(247,201,72,0.3)',
+        description: 'The smartest choice — where most guests feel the real magic.',
+        perks: [
+          '3 Hours of Arcade Play',
+          'Full Game Access',
+          'Priority Boarding',
+          'VR Trial (15 min)',
+          'Welcome Drink + Snack',
+          '2 Digital Photos',
+        ],
+        upsellTo: 'value',
+        upsellMsg:
+          'For just 250 EGP more, unlock the Best Value package — VIP seating, extended playtime, and our signature experience. The math clearly works in your favor.',
+      },
+      {
+        id: 'value',
+        name: 'Best Value Package',
+        price: 1200,
+        tag: 'Best Value',
+        tagColor: '#7dffb3',
+        tagBg: 'rgba(125,255,179,0.10)',
+        tagBorder: 'rgba(125,255,179,0.30)',
+        description: 'Maximum experience, optimized for the best return on every moment.',
+        perks: [
+          '4 Hours of Arcade Play',
+          'All Access Pass',
+          'Priority Fast Lane',
+          'VR Experience (30 min)',
+          'Food & Drinks Included',
+          'Unlimited Digital Photos',
+          'Exclusive Merch Item',
+        ],
+        upsellTo: null,
+        upsellMsg: null,
+      },
+    ],
+  },
+
+  gold: {
+    id: 'gold',
+    label: 'Gold Packages',
+    icon: '⭐',
+    color: '#f7c948',
+    description: 'Elevated comfort, priority access — a genuine cut above',
+    items: [
+      {
+        id: 'gold-std',
+        name: 'Gold Standard',
+        price: 1800,
+        tag: 'Elevated',
+        tagColor: '#f7c948',
+        tagBg: 'rgba(247,201,72,0.10)',
+        tagBorder: 'rgba(247,201,72,0.25)',
+        description: 'Step above the crowd — comfort, priority, and enhanced access.',
+        perks: [
+          '5 Hours Unlimited Play',
+          'Gold Lounge Access',
+          'Express Entry',
+          'Full VR Session',
+          'Premium Dining Credit',
+          'Gold Member Card',
+          'Dedicated Host',
+        ],
+        upsellTo: 'gold-elite',
+        upsellMsg:
+          'One level from the top — Gold Elite unlocks private zones and a personal concierge for just 700 EGP more. The gap in experience is significant.',
+      },
+      {
+        id: 'gold-elite',
+        name: 'Gold Elite',
+        price: 2500,
+        tag: 'Premium',
+        tagColor: '#f7c948',
+        tagBg: 'rgba(247,201,72,0.12)',
+        tagBorder: 'rgba(247,201,72,0.30)',
+        description: 'For those who want the best without going fully private.',
+        perks: [
+          'Unlimited Play',
+          'Private Gold Suite Access',
+          'Concierge Service',
+          'VIP Fast Lane',
+          'Full Dining Package',
+          'Gold Member Benefits',
+          'Exclusive Gift Bag',
+          'Exclusive Game Previews',
+        ],
+        upsellTo: null,
+        upsellMsg: null,
+      },
+    ],
+  },
+
+  vip: {
+    id: 'vip',
+    label: 'VIP Packages',
+    icon: '👑',
+    color: '#c084fc',
+    description: 'Exclusive, private — designed for those who demand the absolute best',
+    items: [
+      {
+        id: 'vip-priv',
+        name: 'VIP Private',
+        price: 3500,
+        tag: 'Exclusive',
+        tagColor: '#c084fc',
+        tagBg: 'rgba(192,132,252,0.10)',
+        tagBorder: 'rgba(192,132,252,0.30)',
+        description: 'A fully private, tailored experience for individuals or small groups.',
+        perks: [
+          'Full Day Private Booking',
+          'Exclusive VIP Room',
+          'Butler Service',
+          'All Premium Games',
+          'Gourmet Dining',
+          'Premium Bar',
+          'Custom Lighting & Music',
+          'Photographer Included',
+        ],
+        upsellTo: 'vip-ultra',
+        upsellMsg:
+          'For groups or the ultimate celebration, VIP Ultra transforms the entire floor into your private cosmos. An experience with no equal.',
+      },
+      {
+        id: 'vip-ultra',
+        name: 'VIP Ultra',
+        price: 6000,
+        tag: 'Ultimate',
+        tagColor: '#ff6b9d',
+        tagBg: 'rgba(255,107,157,0.10)',
+        tagBorder: 'rgba(255,107,157,0.30)',
+        description: 'The highest tier — entire private floor, bespoke service, utterly unforgettable.',
+        perks: [
+          'Full Floor Private Booking',
+          'Dedicated Event Team',
+          'Custom Themed Setup',
+          'Unlimited Everything',
+          'Celebrity Chef Dining',
+          'Live DJ / Entertainment',
+          'Brand Film Package',
+          '365-Day Replay Pass',
+        ],
+        upsellTo: null,
+        upsellMsg: null,
+      },
+    ],
+  },
+}
+
+export const birthdayPackages = [
+  {
+    id: 'bday-basic',
+    name: 'Birthday Basic',
+    price: 2200,
+    color: '#4fc3f7',
+    tag: null,
+    description:
+      'Celebrate in style with a dedicated birthday zone and a fully personalized experience.',
+    perks: [
+      'Up to 10 Guests',
+      '3 Hours of Play',
+      'Birthday Cake',
+      'Decorated Zone',
+      'Group Photo Session',
+      'Dedicated Party Host',
+    ],
+  },
+  {
+    id: 'bday-prem',
+    name: 'Birthday Premium',
+    price: 3800,
+    color: '#f7c948',
+    tag: 'Most Popular',
+    description:
+      'An elevated celebration with premium food, premium decor, and exclusive experiences.',
+    perks: [
+      'Up to 20 Guests',
+      '5 Hours of Play',
+      'Custom Celebration Cake',
+      'Premium Decorations',
+      'Full Food Spread',
+      'VR Experience Included',
+      'Dedicated Event Manager',
+      'Birthday Film Package',
+    ],
+  },
+  {
+    id: 'bday-vip',
+    name: 'VIP Birthday Experience',
+    price: 7500,
+    color: '#ff6b9d',
+    tag: 'Ultimate',
+    description:
+      'The ultimate birthday spectacle — private, extravagant, and truly unforgettable.',
+    perks: [
+      'Unlimited Guests',
+      'Full Day Private Floor',
+      'Custom Theme & Full Setup',
+      'Gourmet Catering',
+      'Live Entertainment',
+      'Full Film & Photo Package',
+      'Personalized Guest Gifts',
+      'Year-round VIP Membership',
+    ],
+  },
+]
+
+export const addOns = [
+  {
+    id: 'addon-time',
+    name: 'Extra 30 Minutes',
+    price: 150,
+    icon: '⏱️',
+    description: 'Extend your session when the fun refuses to stop.',
+  },
+  {
+    id: 'addon-seat',
+    name: 'VIP Seating Upgrade',
+    price: 200,
+    icon: '🛋️',
+    description: 'Premium lounge seating in the exclusive zone.',
+  },
+  {
+    id: 'addon-entry',
+    name: 'Fast Entry Pass',
+    price: 100,
+    icon: '⚡',
+    description: 'Skip the queue — your time is too valuable to wait.',
+  },
+  {
+    id: 'addon-drinks',
+    name: 'Drinks Package',
+    price: 250,
+    icon: '🥂',
+    description: 'Curated drinks selection for the full session duration.',
+  },
+  {
+    id: 'addon-vr',
+    name: 'Extra VR Session',
+    price: 300,
+    icon: '🥽',
+    description: '30 additional minutes in the full VR experience zone.',
+  },
+  {
+    id: 'addon-photo',
+    name: 'Photography Package',
+    price: 350,
+    icon: '📸',
+    description: 'Professional shots + all digital edits delivered same day.',
+  },
+]
+
+export const experiences = [
+  {
+    id: 'arcade',
+    icon: '🕹️',
+    title: 'Arcade Floor',
+    tag: '80+ Games',
+    description:
+      'The heartbeat of Cosmo City — 80+ premium arcade games from timeless classics to cutting-edge modern machines.',
+    color: '#4fc3f7',
+    stats: [
+      { label: 'Games', value: '80+' },
+      { label: 'Genres', value: '12' },
+    ],
+  },
+  {
+    id: 'vr',
+    icon: '🥽',
+    title: 'VR Universe',
+    tag: 'Immersive',
+    description:
+      'Step inside 12 distinct virtual worlds. From deep-space exploration to adrenaline combat — each session is a completely new reality.',
+    color: '#c084fc',
+    stats: [
+      { label: 'Worlds', value: '12' },
+      { label: 'Max Time', value: '60min' },
+    ],
+  },
+  {
+    id: 'lounge',
+    icon: '🛋️',
+    title: 'VIP Lounge',
+    tag: 'Exclusive',
+    description:
+      'A private sanctuary above the arcade floor. Premium seating, dedicated service, and a curated menu for those who want everything.',
+    color: '#f7c948',
+    stats: [
+      { label: 'Capacity', value: '20' },
+      { label: 'Access', value: 'VIP+' },
+    ],
+  },
+  {
+    id: 'racing',
+    icon: '🏎️',
+    title: 'Racing Simulators',
+    tag: 'Pro-Grade',
+    description:
+      'Full-motion racing simulators with force-feedback wheels and cockpit seats. The closest you get to a real track without leaving Cairo.',
+    color: '#ff6b9d',
+    stats: [
+      { label: 'Stations', value: '8' },
+      { label: 'Tracks', value: '40+' },
+    ],
+  },
+]
+
+// Flat list of all packages for lookup
+export const allPackages = Object.values(packages).flatMap(c => c.items)
